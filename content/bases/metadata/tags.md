@@ -2,7 +2,7 @@ This note houses a bunch of useful tags.
 
 **Meta**
 
-#todo
+#todo #news
 
 **Marrow / Bonelab**
 

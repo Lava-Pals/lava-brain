@@ -1,6 +1,6 @@
 # yaml-language-server: $schema=./quartz/plugins/quartz-plugins.schema.json
 configuration:
-  pageTitle: Quartz 5
+  pageTitle: The Lava Brain
   pageTitleSuffix: ""
   enableSPA: true
   enablePopovers: true
@@ -12,6 +12,8 @@ configuration:
     - private
     - templates
     - .obsidian
+    - authors
+    - categories
   theme:
     fontOrigin: googleFonts
     cdnCaching: true
@@ -257,6 +259,9 @@ plugins:
         - description
         - tags
         - aliases
+        - categories
+        - authors
+
       excludedProperties: []
       hidePropertiesView: false
       delimiters: ---

@@ -4,7 +4,6 @@ tags:
   - decorators
   - crate-spawners
 ---
-
 ## Basic Setup
 
 First, add a Crate Spawner of the **Clipboard Lore** crate. Add the **Lore Clipboard Proxy** component, then fill it out!
