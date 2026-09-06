@@ -4,7 +4,8 @@ node_modules
 public
 prof
 tsconfig.tsbuildinfo
-.obsidian
+# Share Obsidian settings, but keep the local workspace layout private.
+**/.obsidian/workspace.json
 .quartz-cache
 private/
 .replit
