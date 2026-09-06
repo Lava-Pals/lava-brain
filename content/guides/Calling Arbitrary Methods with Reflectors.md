@@ -1,7 +1,7 @@
 ---
 categories:
   - "[[User Guides]]"
-  - "[[Ult Events]]"
+  - "[[UltEvents]]"
 authors: "[[bugobug]]"
 ---
 

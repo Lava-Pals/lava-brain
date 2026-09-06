@@ -9,9 +9,9 @@ authors:
   - "[[bugobug]]"
   - "[[fizzyhex|reviewed by fizzyhex]]"
 ---
-The [[Bonelab Patch 6 Hotfix]] has been released! It contains security patches, an upgrade to the [[Ult Events]] package with new utilities, and some changes to be aware of to ensure your mods are using the best available tools.
+The [[Bonelab Patch 6 Hotfix]] has been released! It contains security patches, an upgrade to the [[UltEvents]] package with new utilities, and some changes to be aware of to ensure your mods are using the best available tools.
 
-## What's new for Ult Events?
+## What's new for UltEvents?
 
 * We've officially upgraded to UltEvents 3! What does this mean?
 	 - We can directly edit fields, private or public
