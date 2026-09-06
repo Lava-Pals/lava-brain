@@ -4,7 +4,7 @@ categories:
 tags:
   - meta
 ---
-## Pre-requirements
+## Pre-requisites
 
 - [Node.js](https://nodejs.org/en/download)
 - `npm` (which is included with Node)
