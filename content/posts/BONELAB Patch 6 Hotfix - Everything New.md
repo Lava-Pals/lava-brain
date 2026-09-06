@@ -72,7 +72,7 @@ Accessors, as the name suggests, includes helper methods to access values we can
 
 ### Reflectors
 
-![[Pasted image 20260906015553.png]]
+![[reflectors.png]]
 
 The new Reflectors class allows us to run methods on `targets` by passing them as arguments.
 
