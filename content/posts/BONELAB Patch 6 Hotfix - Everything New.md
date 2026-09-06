@@ -91,7 +91,11 @@ This update includes heavy security fixes, blocking dangerous types that could l
 > 
 ## UltUtils Update
 
-To assist with calling methods, we've updated our unofficial [UltUtils](https://github.com/Lava-Pals/ult-utils)  with an automatic method generator to make this process super quick and easy while making sure it is as performant as possible. Simply right click any `UltEvent` and then navigate to `Ult Utils -> Generate Method (Wizard)`:
+To assist with calling methods, we've updated our unofficial [UltUtils](https://github.com/Lava-Pals/ult-utils)  package with new UI! It makes this process super quick and easy while keeping performance in mind.
+
+The Method Generation Wizard automates everything required to call methods: resolving parameter types, creating the parameter arrays and caching the MethodInfo.
+
+Right click any `UltEvent` and then navigate to `Ult Utils -> Generate Method (Wizard)`:
 
 ![[UltUtils.png]]
 

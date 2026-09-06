@@ -6,10 +6,4 @@ This site houses information related to modding of [[Bonelab]], and potentially 
 
 ---
 
-## Guides
-
-![[guides]]
-
-## Posts
-
-![[posts]]
+![[Base.base]]

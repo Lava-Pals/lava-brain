@@ -5,18 +5,6 @@ properties:
   file.mtime:
     displayName: last updated
 views:
-  - type: cards
-    name: Contributors
-    filters:
-      and:
-        - categories.contains(link("Contributors"))
-        - '!file.inFolder("templates")'
-    order:
-      - formula.name
-    image: formula.github_avatar
-    cardSize: 64
-    imageAspectRatio: 1.1
-    imageFit: contain
   - type: table
     name: Guides
     filters:
@@ -41,7 +29,19 @@ views:
       - property: file.mtime
         direction: DESC
   - type: table
-    name: Ult Eventing
+    name: Ult Events
+    filters:
+      or:
+        - file.hasLink("bases/meta/categories/UltEvents.md")
+  - type: cards
+    name: Contributors
     filters:
       and:
-        - categories.contains(link("Ult Events"))
+        - categories.contains(link("Contributors"))
+        - '!file.inFolder("templates")'
+    order:
+      - formula.name
+    image: formula.github_avatar
+    cardSize: 64
+    imageAspectRatio: 1.1
+    imageFit: contain
