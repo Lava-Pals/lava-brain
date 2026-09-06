@@ -23,6 +23,7 @@
   --highlight: #64747ed5 !important;
   --heat: #adb5d5d1
 }
+
 :root[saved-theme="dark"] {
   --highlight: #ff6e3ada !important;
   --heat: #a13f2954
@@ -38,9 +39,10 @@ a.internal {
   text-decoration-color: var(--highlight) !important;
 }
 
+// svg grain for adding NOISE to things
+$grain-texture: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='180' height='180' viewBox='0 0 180 180'%3E%3Cfilter id='grain' x='0' y='0' width='100%25' height='100%25'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='3' stitchTiles='stitch'/%3E%3CfeColorMatrix type='saturate' values='0'/%3E%3CfeComponentTransfer%3E%3CfeFuncA type='linear' slope='.12'/%3E%3C/feComponentTransfer%3E%3C/filter%3E%3Cpath fill='white' filter='url(%23grain)' d='M0 0h180v180H0z'/%3E%3C/svg%3E");
+
 // Content Grain
-// inserts a grainy svg square so that we can use it to render grain
-// super gross, sorry lol
 
 .page>#quartz-body {
   position: relative;
@@ -52,7 +54,7 @@ a.internal {
     position: absolute;
     inset: 0;
     // var used by search bar outline: --raw-border
-    border-inline: 2px solid var(--light); // TODO: change this to the gradients colour?
+    border-inline: 2px solid var(--light);
     pointer-events: none;
     z-index: 2;
     transition: opacity var(--reader-fade-duration) ease;
@@ -66,7 +68,7 @@ a.internal {
     pointer-events: none;
     transition: opacity var(--reader-fade-duration) ease;
 
-    background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='180' height='180' viewBox='0 0 180 180'%3E%3Cfilter id='grain' x='0' y='0' width='100%25' height='100%25'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='3' stitchTiles='stitch'/%3E%3CfeColorMatrix type='saturate' values='0'/%3E%3CfeComponentTransfer%3E%3CfeFuncA type='linear' slope='.12'/%3E%3C/feComponentTransfer%3E%3C/filter%3E%3Cpath fill='white' filter='url(%23grain)' d='M0 0h180v180H0z'/%3E%3C/svg%3E");
+    background-image: $grain-texture;
     background-size: 180px 180px;
     background-repeat: repeat;
   }
@@ -114,8 +116,7 @@ a.internal {
 // adds a tile grid to the site's background, visible on bigger screens.
 // parallax is handled by parallax.inline.ts
 
-#quartz-root
-{
+#quartz-root {
   position: relative;
   isolation: isolate;
 
@@ -134,10 +135,13 @@ a.internal {
     inset: 0;
     z-index: -2;
     pointer-events: none;
-    background: radial-gradient(at center top, var(--background-secondary) 0%, var(--background-primary) 70%, var(--heat) 100%) var(--background-primary);
+    // layer grain over the gradient, beneath the separate parallax grid.
+    background:
+      $grain-texture 0 0 / 180px 180px repeat,
+      radial-gradient(at center top, var(--background-secondary) 0%, var(--background-primary) 70%, var(--heat) 100%) var(--background-primary);
     transition: opacity var(--reader-fade-duration) ease;
   }
-  
+
   &::before {
     content: "";
     position: fixed;
@@ -160,18 +164,19 @@ a.internal {
 // ::before and ::after elements in the selector
 
 :root[reader-mode="on"] {
+
   body,
   #quartz-root,
-  .page > #quartz-body,
-  .page > #quartz-body .center,
-  .page > #quartz-body footer {
+  .page>#quartz-body,
+  .page>#quartz-body .center,
+  .page>#quartz-body footer {
     background-color: var(--background-primary) !important;
   }
 
   #quartz-root::before,
   #quartz-root::after,
-  .page > #quartz-body::before,
-  .page > #quartz-body::after,
+  .page>#quartz-body::before,
+  .page>#quartz-body::after,
   .left.sidebar::before,
   .right.sidebar::before {
     opacity: 0;
