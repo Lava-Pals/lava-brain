@@ -1,0 +1,12 @@
+views:
+  - type: table
+    name: Mentions
+    filters:
+      or:
+        - file.links.contains(this)
+        - authors.contains(this)
+  - type: table
+    name: User's Guides
+    filters:
+      and:
+        - authors.contains(this)

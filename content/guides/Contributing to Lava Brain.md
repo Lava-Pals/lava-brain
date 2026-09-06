@@ -55,7 +55,7 @@ Write a summary of your changes into the `Summary` box. If you need to include m
 
 Push your changes to get them online. When pushing for the first time, a modal should appear asking if you want to create a fork:
 
-> [!EXAMPLE]- Fork Request Example
+> [!EXAMPLE]- Screenshot
 > ![[ghd-fork-request-syptlk.webp]]
 
 Click `Fork this repository`. This creates a place for your changes to go, without them instantly being pushed to the main repository.
@@ -70,12 +70,12 @@ If you've made any more changes, make sure to push them now.
 
 1. `Branch -> Create a pull request`
 
-> [!EXAMPLE]-
+> [!EXAMPLE]- Example
 > ![[ghd-pull-request-0u6fvu.webp]]
 
 2. Fill in the title and description to describe the changes you've made.
 
-> [!EXAMPLE]-
+> [!EXAMPLE]- Example
 > ![[gh-pull-request-zxfrst.webp]]
 
 3. If your changes are ready to be merged into the site, click **Create a pull request**. Otherwise, click **▼ Create draft pull request**, and you can make changes until your ready.

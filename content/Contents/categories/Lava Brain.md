@@ -7,3 +7,7 @@ Lava Brain is a community-driven effort to provide resources for modding [[Marro
 ## See Also
 
 - [[Contributing to Lava Brain]]
+
+## Mentions
+
+![[Category Filter.base]]
