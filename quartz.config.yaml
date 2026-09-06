@@ -195,6 +195,11 @@ plugins:
     layout:
       position: beforeBody
       priority: 25
+  - source: "./quartz/plugins/timestamp-display"
+    enabled: true
+    layout:
+      position: afterBody
+      priority: 20
   - source: "@quartz-community/tag-list"
     enabled: false
     layout:
