@@ -8,8 +8,9 @@ views:
   - type: table
     name: Guides
     filters:
-      and:
+      or:
         - categories.contains(link("User Guides"))
+        - categories.contains(link("Guides"))
     order:
       - file.name
       - tags

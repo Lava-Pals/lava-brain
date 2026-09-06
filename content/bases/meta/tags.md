@@ -2,7 +2,9 @@ This note houses a bunch of useful tags.
 
 **Meta**
 
-#todo #news
+Tags that relate to Lava Brain.
+
+#todo #news #tags
 
 **Marrow / Bonelab**
 
