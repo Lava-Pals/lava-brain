@@ -1,7 +1,7 @@
 # yaml-language-server: $schema=./quartz/plugins/quartz-plugins.schema.json
 configuration:
   pageTitle: The Lava Brain
-  pageTitleSuffix: ""
+  pageTitleSuffix: " 🫂"
   enableSPA: true
   enablePopovers: true
   analytics:
@@ -12,8 +12,6 @@ configuration:
     - private
     - templates
     - .obsidian
-    - authors
-    - categories
   theme:
     fontOrigin: googleFonts
     cdnCaching: true
@@ -192,6 +190,11 @@ plugins:
     layout:
       position: beforeBody
       priority: 20
+  - source: "./quartz/plugins/author-byline"
+    enabled: true
+    layout:
+      position: beforeBody
+      priority: 25
   - source: "@quartz-community/tag-list"
     enabled: false
     layout:
@@ -254,21 +257,19 @@ plugins:
   - source: "@quartz-community/note-properties"
     enabled: true
     options:
-      includeAll: false
-      includedProperties:
-        - description
-        - tags
-        - aliases
-        - categories
-        - authors
+      includeAll: true
+      # includedProperties:
+      #   - description
 
-      excludedProperties: []
+      excludedProperties:
+        - modified
+        - title
       hidePropertiesView: false
       delimiters: ---
       language: yaml
     order: 5
     layout:
-      position: beforeBody
+      position: afterBody
       priority: 15
       display: all
   - source: "@quartz-community/obsidian-plugin-excalidraw"

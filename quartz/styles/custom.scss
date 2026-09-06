@@ -1,12 +1,179 @@
 @use "./variables.scss" as *;
 
-// put your custom CSS here!
+// Note Properties Padding
+// the properties widget doesn't seem to have padding underneath by default.
+
+.note-properties {
+  padding-bottom: 12px;
+}
+
+// theme variable overrides
+
+:root {
+  --reader-fade-duration: 400ms;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  :root {
+    --reader-fade-duration: 0ms;
+  }
+}
 
 :root[saved-theme="light"] {
-  --highlight: #ff4d2e55 !important;
+  --highlight: #64747ed5 !important;
+  --heat: #adb5d5d1
 }
-
 :root[saved-theme="dark"] {
-  --highlight: #ff6b3560 !important;
+  --highlight: #ff6e3ada !important;
+  --heat: #a13f2954
 }
 
+// remove highlights from wiki links
+a.internal-link,
+a.internal {
+  background-color: transparent !important;
+  text-underline-offset: 0.15em;
+
+  text-decoration: underline !important;
+  text-decoration-color: var(--highlight) !important;
+}
+
+// Content Grain
+// inserts a grainy svg square so that we can use it to render grain
+// super gross, sorry lol
+
+.page>#quartz-body {
+  position: relative;
+  isolation: isolate;
+
+  // outline the layout containing both sidebars and the body
+  &::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    // var used by search bar outline: --raw-border
+    border-inline: 2px solid var(--light); // TODO: change this to the gradients colour?
+    pointer-events: none;
+    z-index: 2;
+    transition: opacity var(--reader-fade-duration) ease;
+  }
+
+  &::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    z-index: -1;
+    pointer-events: none;
+    transition: opacity var(--reader-fade-duration) ease;
+
+    background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='180' height='180' viewBox='0 0 180 180'%3E%3Cfilter id='grain' x='0' y='0' width='100%25' height='100%25'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='3' stitchTiles='stitch'/%3E%3CfeColorMatrix type='saturate' values='0'/%3E%3CfeComponentTransfer%3E%3CfeFuncA type='linear' slope='.12'/%3E%3C/feComponentTransfer%3E%3C/filter%3E%3Cpath fill='white' filter='url(%23grain)' d='M0 0h180v180H0z'/%3E%3C/svg%3E");
+    background-size: 180px 180px;
+    background-repeat: repeat;
+  }
+}
+
+// Sidebar Grids
+// Adds tiled grid behind sidebar content
+
+@mixin sidebar-grid {
+  isolation: isolate;
+
+  // @media all and ($mobile) {
+  //   position: relative;
+  // }
+
+  // insert new element with a grid pattern underneath the sidebar
+
+  &::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    z-index: -1;
+    pointer-events: none;
+    background-size: 40px 40px !important;
+    transition: opacity var(--reader-fade-duration) ease;
+    // can use deg here too
+    background-image: linear-gradient(to right, #d49797 2px, transparent 2px),
+      linear-gradient(to bottom, #854a4a9a 2px, transparent 2px) !important;
+    -webkit-mask-image: linear-gradient(to top, transparent, black);
+    mask-image: linear-gradient(to bottom, transparent, rgba(0, 0, 0, 0.068) 2%, rgba(0, 0, 0, 0.062) 20%, transparent);
+  }
+}
+
+.left.sidebar {
+  @include sidebar-grid;
+}
+
+@media not all and ($mobile) {
+  .right.sidebar {
+    @include sidebar-grid;
+  }
+}
+
+// Background Grid
+// adds a tile grid to the site's background, visible on bigger screens.
+// parallax is handled by parallax.inline.ts
+
+#quartz-root
+{
+  position: relative;
+  isolation: isolate;
+
+  // @media all and ($mobile) {
+  //   position: relative;
+  // }
+
+  // insert new element with a grid pattern underneath the sidebar
+
+  min-height: 100vh;
+  background: #000;
+
+  &::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    z-index: -2;
+    pointer-events: none;
+    background: radial-gradient(at center top, var(--background-secondary) 0%, var(--background-primary) 70%, var(--heat) 100%) var(--background-primary);
+    transition: opacity var(--reader-fade-duration) ease;
+  }
+  
+  &::before {
+    content: "";
+    position: fixed;
+    inset: 0;
+    background-position: 0 var(--parallax-offset, 0px);
+    z-index: -1;
+    pointer-events: none;
+    background-size: 80px 80px !important;
+    transition: opacity var(--reader-fade-duration) ease;
+    background-image: linear-gradient(to right, #d49797 1px, transparent 1px),
+      linear-gradient(to bottom, #854a4a9a 1px, transparent 1px) !important;
+    -webkit-mask-image: linear-gradient(to bottom, transparent, black);
+    mask-image: linear-gradient(to bottom, transparent, rgba(0, 0, 0, 0.144) 60%, black 96%, transparent 100%);
+    mix-blend-mode: screen
+  }
+}
+
+// Reader Mode Respect
+// Makes sure grids and the background gradient are disabeld by including
+// ::before and ::after elements in the selector
+
+:root[reader-mode="on"] {
+  body,
+  #quartz-root,
+  .page > #quartz-body,
+  .page > #quartz-body .center,
+  .page > #quartz-body footer {
+    background-color: var(--background-primary) !important;
+  }
+
+  #quartz-root::before,
+  #quartz-root::after,
+  .page > #quartz-body::before,
+  .page > #quartz-body::after,
+  .left.sidebar::before,
+  .right.sidebar::before {
+    opacity: 0;
+  }
+}

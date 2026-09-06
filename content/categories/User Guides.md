@@ -1,1 +1,0 @@
-User-attributed guides intended for different

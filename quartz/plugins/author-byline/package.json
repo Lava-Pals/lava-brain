@@ -1,0 +1,23 @@
+{
+  "name": "author-byline",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "exports": {
+    ".": "./index.js",
+    "./components": "./index.js"
+  },
+  "quartz": {
+    "name": "author-byline",
+    "displayName": "Author Byline",
+    "category": "component",
+    "version": "1.0.0",
+    "components": {
+      "AuthorByline": {
+        "displayName": "Author Byline",
+        "defaultPosition": "beforeBody",
+        "defaultPriority": 25
+      }
+    }
+  }
+}

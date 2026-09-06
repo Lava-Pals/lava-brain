@@ -1,0 +1,70 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<rss version="2.0">
+    <channel>
+      <title>The Lava Brain</title>
+      <link>https://lava-pals.github.io</link>
+      <description>Last 10 notes on The Lava Brain</description>
+      <generator>Quartz -- quartz.jzhao.xyz</generator>
+      <item>
+    <title>Guides</title>
+    <link>https://lava-pals.github.io/bases/guides.base</link>
+    <guid>https://lava-pals.github.io/bases/guides.base</guid>
+    <description><![CDATA[  ]]></description>
+    <pubDate>Sat, 05 Sep 2026 23:00:35 GMT</pubDate>
+  </item><item>
+    <title>Posts</title>
+    <link>https://lava-pals.github.io/bases/posts.base</link>
+    <guid>https://lava-pals.github.io/bases/posts.base</guid>
+    <description><![CDATA[  ]]></description>
+    <pubDate>Sat, 05 Sep 2026 23:00:35 GMT</pubDate>
+  </item><item>
+    <title>authors</title>
+    <link>https://lava-pals.github.io/authors/</link>
+    <guid>https://lava-pals.github.io/authors/</guid>
+    <description><![CDATA[  ]]></description>
+    <pubDate>Sat, 05 Sep 2026 23:00:35 GMT</pubDate>
+  </item><item>
+    <title>todo</title>
+    <link>https://lava-pals.github.io/tags/todo</link>
+    <guid>https://lava-pals.github.io/tags/todo</guid>
+    <description><![CDATA[  ]]></description>
+    <pubDate>Sat, 05 Sep 2026 23:00:35 GMT</pubDate>
+  </item><item>
+    <title>news</title>
+    <link>https://lava-pals.github.io/tags/news</link>
+    <guid>https://lava-pals.github.io/tags/news</guid>
+    <description><![CDATA[  ]]></description>
+    <pubDate>Sat, 05 Sep 2026 23:00:35 GMT</pubDate>
+  </item><item>
+    <title>ult-events</title>
+    <link>https://lava-pals.github.io/tags/ult-events</link>
+    <guid>https://lava-pals.github.io/tags/ult-events</guid>
+    <description><![CDATA[  ]]></description>
+    <pubDate>Sat, 05 Sep 2026 23:00:35 GMT</pubDate>
+  </item><item>
+    <title>physics</title>
+    <link>https://lava-pals.github.io/tags/physics</link>
+    <guid>https://lava-pals.github.io/tags/physics</guid>
+    <description><![CDATA[  ]]></description>
+    <pubDate>Sat, 05 Sep 2026 23:00:35 GMT</pubDate>
+  </item><item>
+    <title>joints</title>
+    <link>https://lava-pals.github.io/tags/joints</link>
+    <guid>https://lava-pals.github.io/tags/joints</guid>
+    <description><![CDATA[  ]]></description>
+    <pubDate>Sat, 05 Sep 2026 23:00:35 GMT</pubDate>
+  </item><item>
+    <title>guns</title>
+    <link>https://lava-pals.github.io/tags/guns</link>
+    <guid>https://lava-pals.github.io/tags/guns</guid>
+    <description><![CDATA[  ]]></description>
+    <pubDate>Sat, 05 Sep 2026 23:00:35 GMT</pubDate>
+  </item><item>
+    <title>props</title>
+    <link>https://lava-pals.github.io/tags/props</link>
+    <guid>https://lava-pals.github.io/tags/props</guid>
+    <description><![CDATA[  ]]></description>
+    <pubDate>Sat, 05 Sep 2026 23:00:35 GMT</pubDate>
+  </item>
+    </channel>
+  </rss>

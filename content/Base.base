@@ -1,0 +1,47 @@
+formulas:
+  linked_name: link(github, file.name)
+  github_avatar: github + ".png?size=128"
+properties:
+  file.mtime:
+    displayName: last updated
+views:
+  - type: cards
+    name: Contributors
+    filters:
+      and:
+        - categories.contains(link("Contributors"))
+        - '!file.inFolder("templates")'
+    order:
+      - formula.name
+    image: formula.github_avatar
+    cardSize: 64
+    imageAspectRatio: 1.1
+    imageFit: contain
+  - type: table
+    name: Guides
+    filters:
+      and:
+        - categories.contains(link("User Guides"))
+    order:
+      - file.name
+      - tags
+      - file.mtime
+    sort:
+      - property: file.mtime
+        direction: DESC
+  - type: list
+    name: Posts
+    filters:
+      and:
+        - categories.contains(link("Posts"))
+    order:
+      - file.name
+      - file.mtime
+    sort:
+      - property: file.mtime
+        direction: DESC
+  - type: table
+    name: Ult Eventing
+    filters:
+      and:
+        - categories.contains(link("Ult Events"))
