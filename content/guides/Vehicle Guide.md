@@ -1,12 +1,13 @@
 ---
 tags:
-  - spawnables
   - vehicles
 authors:
   - "[[sonofforehead]]"
 categories:
+  - "[[Spawnables]]"
   - "[[Bonelab]]"
   - "[[Extended SDK]]"
+  - "[[User Guides]]"
 ---
 
 ## Beginning
@@ -14,7 +15,7 @@ categories:
 Begin with an [Extended SDK](https://github.com/notnotnotswipez/Marrow-ExtendedSDK-MAINTAINED) project and a prefab that includes whatever model you're using. 
 This guide does assume you have prior Unity + Modding experience.
 
-The guide explains how to set up a basic vehicle based off the GoKart, I'll only go over the required adjustments, for more information on optional values, see [[content/guides/general/Vehicles/Vehicle Wheels]]
+The guide explains how to set up a basic vehicle based off the GoKart, I'll only go over the required adjustments, for more information on optional values, see [[Vehicle Wheels]]
 
 Before you do anything, I would suggest adding colliders however detailed you want, *then* move on in the guide.
 
@@ -69,7 +70,7 @@ Go back to your ATV script on the root of the prefab, assign all the wheels acco
 ![[VehicleAfterWheelsATVScript.png | 500]]
 
 
-### For more information on wheels, see the [[content/guides/general/Vehicles/Vehicle Wheels]] guide.
+### For more information on wheels, see the [[Vehicle Wheels]] guide.
 
 # The Steering Wheel
 Make a new Game Object as the parent of your steering wheel, It's very important the Game Object is rotated and aligned with the steering wheel mesh. 
@@ -109,7 +110,7 @@ IT'S *VERY* IMPORTANT IT IS ORIENTATED THE SAME WAY IN THE SCREENSHOTS!!!! AS WE
 After you've finished all that, we can go back to our wheels! Selecting the **TWO FRONT**, in the *Second* config joint, assign the HandleBars as the Connected Body. Next, go to you ATV Script and assign the HandleBars to the Front Axle.
 
 # The Driver Seat
-I won't go over how to make a seat, as I've already made a separate guide, [[content/guides/general/Seat]]. **BUT** once you have made the seat, assign it to the Driver Seat in the ATV script.
+I won't go over how to make a seat, as I've already made a separate guide, [[Seats Guide]]. **BUT** once you have made the seat, assign it to the Driver Seat in the ATV script.
 
 # Motor SFX
 All these settings pretty much explain themselves, and vary depending on what vehicle you're going for, if you really don't know what to do, here's the GoKarts settings. And of course you'll need your own sound effects. Make sure to assign the MotorSFX in the ATV script.

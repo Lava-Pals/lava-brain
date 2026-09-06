@@ -11,3 +11,5 @@ Authors are separated by notes. Dedicated notes for authors allows a single sour
 The [[Graph View]] can be used to see links between different authors and their contributors.
 
 **P.S. Thanks everyone! 🧡**
+
+![[Contributors.base]]

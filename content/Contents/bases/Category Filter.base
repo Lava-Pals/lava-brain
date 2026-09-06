@@ -1,0 +1,27 @@
+summaries:
+  Filled: values.filter(!value.isType("null")).length
+filters:
+  and:
+    - or:
+        - and:
+            - tags.contains("#" + this.file.name.lower())
+        - and:
+            - file.hasProperty("categories") && categories.contains(this.file)
+properties:
+  file.name:
+    displayName: Mentioned In
+views:
+  - type: table
+    name: Mentions
+    order:
+      - file.name
+      - categories
+    sort:
+      - property: categories
+        direction: DESC
+      - property: file.name
+        direction: ASC
+    summaries: {}
+    columnSize:
+      file.name: 201
+      note.tags: 286

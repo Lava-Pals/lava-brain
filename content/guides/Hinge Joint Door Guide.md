@@ -1,10 +1,8 @@
 ---
 authors:
   - "[[sonofforehead]]"
-tags:
-  - interaction
-  - physics
 categories:
+  - "[[Physics]]"
   - "[[User Guides]]"
   - "[[Bonelab]]"
   - "[[Extended SDK]]"

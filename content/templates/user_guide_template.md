@@ -1,10 +1,7 @@
 ---
 tags:
-  - spawnables
   - vehicles
 categories:
-  - "[[Extended SDK]]"
-  - "[[Bonelab]]"
   - "[[User Guides]]"
 authors:
   - "[[sonofforehead]]"
@@ -16,7 +13,7 @@ This is an example for creating [[User Guides]] for Lava Brains.
 > [!HELP] New to using Obsidian or writing Markdown files?
 > Check out the official [Obsidian Help ](https://obsidian.md/help/) page!
 
-## Create a Vehicle
+## Example Section
 
 And this is an example of a section. You may wish to embed images into your guides to help with explanations.
 

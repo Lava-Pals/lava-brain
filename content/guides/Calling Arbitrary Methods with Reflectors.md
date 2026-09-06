@@ -3,6 +3,8 @@ categories:
   - "[[User Guides]]"
   - "[[UltEvents]]"
 authors: "[[bugobug]]"
+tags:
+  - advanced
 ---
 
 We need to identify which method we want to invoke first. For this guide, we'll use [`Rigidbody.AddForce(Vector3 force, ForceMode mode)`](https://docs.unity3d.com/6000.5/Documentation/ScriptReference/Rigidbody.AddForce.html) as an example.

@@ -1,8 +1,10 @@
 ---
 categories:
   - "[[Categories]]"
+aliases:
+  - UltEvent
 ---
-Ult Events is a package created by [[Kybernetik]].
+Ult Events is a package created by [[Kybernetik]] that provides a high-level interface for creating logic.
 
 ## Modifications for Bonelab
 
@@ -20,3 +22,5 @@ During the [[Bonelab Patch 6 Hotfix]], further restrictions were made to address
 
 - [UltEvents on Itch.io](https://kybernetik.itch.io/ultevents)
 - [Buy Kybernetik a Coffee!](https://ko-fi.com/kybernetik)
+
+![[Category Filter.base]]

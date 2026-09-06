@@ -4,6 +4,7 @@ categories:
 tags:
   - meta
 ---
+This guide teaches you how to run the Lava Brains website locally to assist with contributions.
 ## Pre-requisites
 
 - [Node.js](https://nodejs.org/en/download)

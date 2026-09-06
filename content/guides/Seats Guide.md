@@ -1,9 +1,8 @@
 ---
-tags:
-  - spawnables
 authors:
   - "[[sonofforehead]]"
 categories:
+  - "[[Spawnables]]"
   - "[[Bonelab]]"
   - "[[Extended SDK]]"
   - "[[User Guides]]"

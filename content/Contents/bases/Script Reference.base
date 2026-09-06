@@ -1,0 +1,7 @@
+views:
+  - type: list
+    name: All Scripts
+    filters:
+      or:
+        - categories.containsAny(link("Bonelab Scripts"), link("Marrow Scripts"))
+    indentProperties: false

@@ -1,11 +1,10 @@
 ---
-tags:
-  - spawnables
-  - vehicles
 categories:
   - "[[Extended SDK]]"
   - "[[Bonelab]]"
   - "[[User Guides]]"
+  - "[[Spawnables]]"
+  - "[[Vehicles]]"
 authors:
   - "[[sonofforehead]]"
 ---

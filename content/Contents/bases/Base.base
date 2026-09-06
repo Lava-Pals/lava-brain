@@ -1,0 +1,88 @@
+formulas:
+  linked_name: link(github, file.name)
+  github_avatar: github + ".png?size=128"
+properties:
+  file.mtime:
+    displayName: last updated
+views:
+  - type: table
+    name: All Guides
+    filters:
+      or:
+        - categories.contains(link("User Guides"))
+        - categories.contains(link("Guides"))
+    order:
+      - file.name
+      - categories
+      - file.mtime
+    sort:
+      - property: file.mtime
+        direction: DESC
+  - type: list
+    name: All Posts
+    filters:
+      and:
+        - categories.contains(link("Posts"))
+    order:
+      - file.name
+      - file.mtime
+    sort:
+      - property: file.mtime
+        direction: DESC
+    indentProperties: false
+  - type: table
+    name: Spawnables
+    filters:
+      or:
+        - categories.contains(link("Spawnables"))
+        - file.hasTag("vehicles")
+    order:
+      - file.name
+      - categories
+      - file.mtime
+  - type: table
+    name: Levels
+    filters:
+      and:
+        - categories.contains(link("Levels"))
+    order:
+      - file.name
+      - categories
+      - file.mtime
+  - type: table
+    name: Avatars
+    filters:
+      and:
+        - categories.contains(link("Avatars"))
+    order:
+      - file.name
+      - categories
+      - file.mtime
+  - type: table
+    name: UltEvents
+    filters:
+      or:
+        - file.hasLink("UltEvents")
+        - categories.contains(link("UltEvents"))
+  - type: list
+    name: Scripts
+    filters:
+      and:
+        - categories.containsAny(link("Bonelab Scripts"), link("Marrow Scripts"))
+    order:
+      - file.name
+    sort:
+      - property: file.name
+        direction: ASC
+  - type: cards
+    name: Contributors 🧡
+    filters:
+      and:
+        - categories.contains(link("Contributors"))
+        - '!file.inFolder("templates")'
+    order:
+      - formula.name
+    image: formula.github_avatar
+    cardSize: 64
+    imageAspectRatio: 1.1
+    imageFit: contain

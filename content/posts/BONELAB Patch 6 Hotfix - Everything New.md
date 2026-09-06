@@ -1,8 +1,8 @@
 ---
 tags:
-  - ult-events
   - news
 categories:
+  - "[[UltEvents]]"
   - "[[Posts]]"
   - "[[Bonelab]]"
 authors:

@@ -1,11 +1,11 @@
 ---
 categories:
   - "[[User Guides]]"
+  - "[[Lighting]]"
+  - "[[Levels]]"
 authors:
   - "[[phoondos]]"
 tags:
-  - "#lighting"
-  - "#levels"
   - bakery
 ---
 Lighting is one of the most important parts of creating a level for any videogame, more so for virtual reality games like Bonelab. 
