@@ -1,0 +1,16 @@
+.DS_Store
+.gitignore
+node_modules
+public
+prof
+tsconfig.tsbuildinfo
+# Share Obsidian settings, but keep the local workspace layout private.
+**/.obsidian/workspace.json
+.quartz-cache
+private/
+.replit
+replit.nix
+.quartz/
+quartz/cli/tui/dist/
+.turbo/
+.quartz-category-check

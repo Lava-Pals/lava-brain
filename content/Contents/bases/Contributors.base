@@ -1,0 +1,19 @@
+formulas:
+  linked_name: link(github, file.name)
+  github_avatar: github + ".png?size=128"
+properties:
+  file.mtime:
+    displayName: last updated
+views:
+  - type: cards
+    name: All Contributors
+    filters:
+      and:
+        - categories.contains(link("Contributors"))
+        - '!file.inFolder("templates")'
+    order:
+      - file.name
+    image: formula.github_avatar
+    cardSize: 110
+    imageAspectRatio: 1.1
+    imageFit: contain

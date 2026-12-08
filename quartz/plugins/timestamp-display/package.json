@@ -1,0 +1,23 @@
+{
+  "name": "timestamp-display",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "exports": {
+    ".": "./index.js",
+    "./components": "./index.js"
+  },
+  "quartz": {
+    "name": "timestamp-display",
+    "displayName": "Timestamp Display",
+    "category": "component",
+    "version": "1.0.0",
+    "components": {
+      "TimestampDisplay": {
+        "displayName": "Timestamp Display",
+        "defaultPosition": "afterBody",
+        "defaultPriority": 20
+      }
+    }
+  }
+}
