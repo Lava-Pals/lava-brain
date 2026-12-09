@@ -4,23 +4,36 @@ categories:
 tags:
   - meta
 ---
-## Pre-requisities
+
+## Introduction
+
+This guide will walk you through how you can get Lava Brains up on your machine, so you can start making guides in around 15 minutes.
+
+Knowledge around Git will help you a lot here. If you have none, it's incredibly useful to learn for all sorts of projects on the internet!
+
+## Pre-requisites
+
+Here's what you'll need to start, everything is free:
 
 - A Git Client
 	- Recommended: [GitHub Desktop](https://desktop.github.com) OR [Lazygit](https://github.com/jesseduffield/lazygit)
+- A GitHub account.
 - [Obsidian](https://obsidian.md)
 
 ## Clone the Repository
 
-Terminal
+**GitHub Desktop**
+
+1. File -> Clone Repository
+2. Switch to the URL tab and enter `https://github.com/Lava-Pals/lava-brain.git`
+
+**OR Terminal:**
+
 ```sh
 git clone https://github.com/Lava-Pals/lava-brain.git
 cd lava-brain
 ```
 
-GitHub Desktop
-1. File -> Clone Repository
-2. Switch to the URL tab and enter `https://github.com/Lava-Pals/lava-brain.git`
 ## Open in Obsidian
 
 1. Under `Open folder as vault`, click **Open**
@@ -39,30 +52,33 @@ Through Obsidian, you can now see all the markdown notes that are used to power 
  
 > [!TIP]
 > Most actions can be accessed through the Command Palette - bound to `Ctrl` + `P`.
+> 
 ## Preview Locally
 
-Lava Brain uses [Quartz](https://quartz.jzhao.xyz) to turn the Obsidian Vault into a website. To see how your changes will look on the live website before contributing, see [[Previewing Locally]].
+Lava Brain uses [Quartz](https://quartz.jzhao.xyz) to turn the Obsidian Vault into a website. To see how your changes will look on the live website before contributing, see [[Previewing Lava Brain Locally]].
 
 ## Contributing
 
-1. Commit your Changes
+### Step 1: Commit your Changes
+
+**Commit** your changes after you've finished a bit of work and are ready to save it in history.
 
 **GitHub Desktop**
 
 Write a summary of your changes into the `Summary` box. If you need to include more details, use the `Description` box.
 
-2. Push your changes
+### Step 2. Push your changes
 
-Push your changes to get them online. When pushing for the first time, a modal should appear asking if you want to create a fork:
+**Push** your changes when you're ready to get them online for review. When pushing for the first time, a modal should appear asking if you want to create a fork:
 
 > [!EXAMPLE]- Screenshot
 > ![[ghd-fork-request-syptlk.webp]]
 
 Click `Fork this repository`. This creates a place for your changes to go, without them instantly being pushed to the main repository.
 
-3. Create a pull request
+### Step 3: Open a pull request
 
-Ready to contribute? Before changes are included, they'll need to be reviewed. To prepare for this, you'll need to open a pull request.
+Ready to contribute? Before changes are included, they'll be open for public review. To prepare for this, you'll need to open a pull request.
 
 If you've made any more changes, make sure to push them now.
 

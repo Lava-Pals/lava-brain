@@ -7,7 +7,7 @@ categories:
   - "[[Bonelab]]"
 authors:
   - "[[bugobug]]"
-  - "[[fizzyhex|reviewed by fizzyhex]]"
+  - "[[fizzyhex|edited by fizzyhex]]"
 ---
 The [[Bonelab Patch 6 Hotfix]] has been released! It contains security patches, an upgrade to the [[UltEvents]] package with new utilities, and some changes to be aware of to ensure your mods are using the best available tools.
 
