@@ -68,7 +68,7 @@ Operators is a base UltEvents class, shipping with UltEvents 3. It was heavily m
 
 ### Accessors
 
-Accessors, as the name suggests, includes helper methods to access values we can't normally access. For example, we are able to use get individual axes of off Vector2s, Vector3s and Quaternions. We can also get and set array elements as well as a few other useful methods (Go try them out!).
+Accessors, as the name suggests, includes helper methods to access values we normally can't. For example, we are able to use get individual axes of off Vector2s, Vector3s and Quaternions. We can also get and set array elements as well as a few other useful methods (Go try them out!).
 
 ### Reflectors
 
@@ -91,7 +91,7 @@ This update includes heavy security fixes, blocking dangerous types that could l
 > 
 ## UltUtils Update
 
-To assist with calling methods, we've updated our unofficial [UltUtils](https://github.com/Lava-Pals/ult-utils)  package with new UI! It makes this process super quick and easy while keeping performance in mind.
+To assist with calling methods, we've updated our unofficial [UltUtils](https://github.com/Lava-Pals/ult-utils)  package with a new tool! It makes this process super quick and easy while keeping performance in mind.
 
 The Method Generation Wizard automates everything required to call methods: resolving parameter types, creating the parameter arrays and caching the MethodInfo.
 
