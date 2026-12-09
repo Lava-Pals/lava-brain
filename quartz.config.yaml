@@ -7,7 +7,7 @@ configuration:
   analytics:
     provider: plausible
   locale: en-US
-  baseUrl: lava-pals.github.io
+  baseUrl: lava-pals.github.io/lava-brain
   ignorePatterns:
     - private
     - templates
