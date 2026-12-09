@@ -3,7 +3,8 @@ name: Deploy Quartz docs to GitHub Pages
 on:
   push:
     branches:
-      - main
+      - v5
+  workflow_dispatch:
  
 permissions:
   contents: read
