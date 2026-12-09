@@ -224,3 +224,60 @@ $grain-texture: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg
     opacity: 0;
   }
 }
+
+// Light-mode callout fixes
+:root[saved-theme="light"] {
+  .callout {
+    .callout-title {
+      color: #ffffff;
+      text-shadow: 1px 1px 2px #000000;
+    }
+    .fold-callout-icon {
+      background-color: transparent;
+      mask-image: none;
+      -webkit-mask-image: none;
+      overflow: visible;
+      filter: drop-shadow(-1px -1px 1px rgba(0, 0, 0, 0.9))
+              drop-shadow(-1px -1px 3px rgba(0, 0, 0, 0.7));
+    }
+    .callout-icon {
+      background-color: transparent;
+      mask-image: none;
+      -webkit-mask-image: none;
+      overflow: visible;
+      filter: drop-shadow(1px 1px 1px rgba(0, 0, 0, 0.9))
+              drop-shadow(1px 1px 3px rgba(0, 0, 0, 0.7));
+    }
+
+    .callout-icon::before {
+      content: "";
+      display: block;
+      width: 100%;
+      height: 100%;
+      background-color: #ffffff;
+      mask-image: var(--callout-icon);
+      -webkit-mask-image: var(--callout-icon);
+      mask-size: contain;
+      -webkit-mask-size: contain;
+      mask-repeat: no-repeat;
+      -webkit-mask-repeat: no-repeat;
+      mask-position: center;
+      -webkit-mask-position: center;
+    }
+    .fold-callout-icon::before {
+      content: "";
+      display: block;
+      width: 100%;
+      height: 100%;
+      background-color: #ffffff;
+      mask-image: var(--callout-icon-fold);
+      -webkit-mask-image: var(--callout-icon-fold);
+      mask-size: contain;
+      -webkit-mask-size: contain;
+      mask-repeat: no-repeat;
+      -webkit-mask-repeat: no-repeat;
+      mask-position: center;
+      -webkit-mask-position: center;
+    }
+  }
+}
