@@ -1,0 +1,1 @@
+Assume the user NEVER wants a commit co-authored, unless they specifically ask.
